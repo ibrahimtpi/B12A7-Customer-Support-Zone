@@ -6,6 +6,7 @@ import Footer from './components/Footer/Footer'
 import CustomerTickets from './components/CustomerTickets/CustomerTickets'
 import TaskStatus from './components/TaskStatus/TaskStatus'
 import ResolvedTasks from './components/ResolvedTasks/ResolvedTasks';
+import { ToastContainer } from 'react-toastify';
 
 const fetchTickets = async () => {
   const res = await fetch('./customer_tickets.json')
@@ -50,7 +51,9 @@ function App() {
   return (
     <>
       <Navbar></Navbar>
+
       <Banner inProgress={inProgress} resolved={resolved}></Banner>
+
       <div className="bg-[#F5F5F5] pb-8">
         <div className='max-w-[1600px] mx-auto px-4 flex flex-col lg:flex-row gap-8'>
           <div className='lg:w-9/12'>
@@ -65,7 +68,10 @@ function App() {
           </div>
         </div>
       </div>
+
       <Footer></Footer>
+
+      <ToastContainer />
     </>
   )
 }
