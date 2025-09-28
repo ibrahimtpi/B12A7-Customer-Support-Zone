@@ -12,7 +12,7 @@ const fetchTickets = async () => {
   const res = await fetch('./customer_tickets.json')
   const data = res.json()
   return data
-}
+} 
 const ticketsPromise = fetchTickets();
 
 function App() {
