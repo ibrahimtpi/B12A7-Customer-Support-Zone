@@ -1,0 +1,110 @@
+[
+  {
+    "id": "TKT001",
+    "title": "Login Issue on Mobile App",
+    "description": "User unable to log in to the iOS application after the latest update. Receives an 'authentication failed' error.",
+    "status": "Open",
+    "priority": "High",
+    "customer": "Alice Johnson",
+    "createdAt": "2025-09-20"
+  },
+  {
+    "id": "TKT002",
+    "title": "Billing Inquiry - Duplicate Charge",
+    "description": "Customer was charged twice for the September premium subscription. Requesting a refund for the extra charge.",
+    "status": "In-Progress",
+    "priority": "Medium",
+    "customer": "Bob Williams",
+    "createdAt": "2025-09-20"
+  },
+  {
+    "id": "TKT003",
+    "title": "Feature Request: Export to CSV",
+    "description": "Need the ability to export report data to a CSV file for external analysis.",
+    "status": "Open",
+    "priority": "Low",
+    "customer": "Charlie Brown",
+    "createdAt": "2025-09-21"
+  },
+  {
+    "id": "TKT004",
+    "title": "Website Downtime Report",
+    "description": "The main company website was inaccessible for approximately 30 minutes this morning.",
+    "status": "Open",
+    "priority": "Critical",
+    "customer": "Dana Scully",
+    "createdAt": "2025-09-21"
+  },
+  {
+    "id": "TKT005",
+    "title": "Forgotten Password Reset Failure",
+    "description": "The 'Forgot Password' link is not sending an email to the user's registered address.",
+    "status": "Open",
+    "priority": "High",
+    "customer": "Evan Wright",
+    "createdAt": "2025-09-22"
+  },
+  {
+    "id": "TKT006",
+    "title": "Documentation Clarification",
+    "description": "The documentation for API endpoint `/users/v2` is outdated and unclear on required parameters.",
+    "status": "Open",
+    "priority": "Medium",
+    "customer": "Fiona Glenanne",
+    "createdAt": "2025-09-22"
+  },
+  {
+    "id": "TKT007",
+    "title": "Slow Load Times for Dashboard",
+    "description": "The main application dashboard takes more than 10 seconds to load, impacting workflow.",
+    "status": "In-Progress",
+    "priority": "High",
+    "customer": "George Michael",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "id": "TKT008",
+    "title": "Refund Request - Unused Service",
+    "description": "Customer canceled service within the 7-day trial window and is requesting a full refund.",
+    "status": "Open",
+    "priority": "Medium",
+    "customer": "Hannah Montana",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "id": "TKT009",
+    "title": "Incorrect Data in Monthly Report",
+    "description": "Report for August shows incorrect totals for 'Active Users' compared to internal metrics.",
+    "status": "Open",
+    "priority": "Critical",
+    "customer": "Ivy Peterson",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "id": "TKT010",
+    "title": "Color Scheme Customization",
+    "description": "A feature request to allow users to customize the interface color scheme (dark mode option).",
+    "status": "Open",
+    "priority": "Low",
+    "customer": "Jack Sparrow",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "id": "TKT011",
+    "title": "Email Notification Failure",
+    "description": "User is not receiving email notifications for task assignment, despite settings being correct.",
+    "status": "In-Progress",
+    "priority": "High",
+    "customer": "Kelly Kapoor",
+    "createdAt": "2025-09-25"
+  },
+  {
+    "id": "TKT012",
+    "title": "UI Bug: Overlapping Text",
+    "description": "In the 'Settings' panel on Chrome browser, some text elements overlap, making them unreadable.",
+    "status": "Open",
+    "priority": "Medium",
+    "customer": "Liam Neeson",
+    "createdAt": "2025-09-25"
+  }
+]
